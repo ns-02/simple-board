@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://wwwhymeleaf.org"
+    xmlns:layout="httpL//www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title layout:title-pattern="$LAYOUT_TITLE - MySite" layout:fragment="title">기본 타이틀</title>
+    <link rel="stylesheet" th:href="@{/front/css/reset.css}" />
+    <link rel="stylesheet" th:href="@{/front/css/style.css}" />
+    <script th:src="@{/front/js/script.js}"></script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <th:block th:replace="layout/header :: header"></th:block>
+
+    <main layout:fragment="content">
+
+    </main>
+
+    <th:block th:replace="layout/footer :: footer"></th:block>
+</body>
+</html>

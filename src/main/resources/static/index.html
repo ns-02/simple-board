@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <link rel="stylesheet" href="front/css/reset.css"/>
+  <style>
+    .wrap_header {background-color: #F00}
+    #header {
+      display: flex;
+      width: 1280px;
+      /*height: 60px;*/
+      /*폰트의 크기를 정확히 알고있을 때, 위아래에서 가운데 정렬을 하는 방법 */
+      margin: 0 auto;
+      border-bottom: 1px solid #CCC;
+    }
+
+    #header .menu_item {width: 200px}
+    .header_logo{background-color: aqua; padding: 22px 0;}
+    .header_menu{background-color: darkorange; padding: 22px 0;}
+    #header .divider{flex-grow: 1}
+
+    .contents {
+      width: 1280px;
+      height: 250px;
+      margin: 0 auto;
+      background-color: #0F0;
+      border-bottom: 1px solid #000;
+    }
+    .wrap_footer {background-color: #CCC}
+    #footer {
+      width: 1280px;
+      height: 150px;
+      margin: 0 auto;;
+    }
+  </style>
+</head>
+<body>
+<div class="wrap_header">
+  <div id="header">
+    <div class="header_logo menu_item">
+      로고
+    </div>
+  <div class="divider"></div>
+    <div class="header_menu menu_item">
+      단축메뉴
+    </div>
+  </div>
+</div>
+
+<div class="wrap_contents">
+  <div>
+    <div class="contents">본문 1</div>
+    <div class="contents">본문 2</div>
+  </div>
+</div>
+
+<div class="wrap_footer">
+  <div id="footer">
+    푸터입니다.
+  </div>
+</div>
+</body>
+</html>
